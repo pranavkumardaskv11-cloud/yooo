@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Christmas Gift For Khushi 🎄</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg,#fff0f0,#fff8e9,#e8fff0);
+    color: #60434b;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    font-size: 20px;
+    animation: snowfall linear infinite;
+    z-index: 10;
+    pointer-events: none;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg,#8c152d,#145b3b);
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(45px,10vw,80px);
+    color: #ffe5a3;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 600px;
+}
+
+.hero button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #ffe5a3;
+    color: #8c152d;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.page {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #fffdf8;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #9c4b4b20;
+}
+
+h2 {
+    color: #a52842;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 17px;
+    margin-bottom: 17px;
+}
+
+.quote {
+    text-align: center;
+    font-size: 22px;
+    color: #b52d4b;
+    font-style: italic;
+}
+
+.gift {
+    text-align: center;
+    background: #fff0e8;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.gift-icon {
+    font-size: 90px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.gift-icon:hover {
+    transform: scale(1.2) rotate(10deg);
+}
+
+#giftMessage {
+    display: none;
+    margin-top: 20px;
+}
+
+.song {
+    text-align: center;
+    padding: 20px;
+    background: #fff0f0;
+    border-radius: 20px;
+}
+
+iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: none;
+    border-radius: 15px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(130px,1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.tile {
+    background: #fff0e8;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.tile span {
+    display: block;
+    font-size: 35px;
+}
+
+footer {
+    background: #145b3b;
+    color: white;
+    padding: 40px 15px;
+    text-align: center;
+}
+
+@media(max-width:600px) {
+    .page {
+        margin: 15px;
+        padding: 22px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Snowfall -->
+<script>
+for(let i=0;i<35;i++){
+    let snow=document.createElement("div");
+    snow.className="snow";
+    snow.innerHTML="❄";
+    snow.style.left=Math.random()*100+"%";
+    snow.style.animationDuration=(5+Math.random()*10)+"s";
+    snow.style.animationDelay=Math.random()*8+"s";
+    document.body.appendChild(snow);
+}
+</script>
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div style="font-size:65px">🎄🎁</div>
+
+    <h1>Merry Christmas<br>Khushi! ❤️</h1>
+
+    <p>
+        A little Christmas surprise made with
+        lots of love, happiness and beautiful wishes
+        just for you! ✨
+    </p>
+
+    <button onclick="document.getElementById('gift').scrollIntoView({behavior:'smooth'})">
+        Open Your Christmas Gift 🎁
+    </button>
+
+    <p style="margin-top:35px">
+        🌻 Sunflowers | 🤍 White Roses | 🎀 Happiness
+    </p>
+
+</header>
+
+
+<!-- GIFT -->
+
+<section class="page" id="gift">
+
+    <h2>🎁 A Special Gift For You</h2>
+
+    <div class="gift">
+
+        <div class="gift-icon" onclick="openGift()">
+            🎁
+        </div>
+
+        <p>Tap the gift to unwrap your surprise! 💗</p>
+
+        <div id="giftMessage">
+
+            <h2>Merry Christmas Khushi! 🎄</h2>
+
+            <p>
+                Surprise! ❤️ This little website is a
+                Christmas gift made especially for you.
+                I hope it brings a smile to your face.
+            </p>
+
+            <h1>🎅🎄🎁💗</h1>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 1 -->
+
+<section class="page">
+
+    <h2>❤️ A Christmas Wish For Khushi</h2>
+
+    <p>
+        Hey Khushi! 🎄❤️
+        Wishing you the happiest Christmas ever!
+        May this beautiful festival bring lots of
+        happiness, peace, laughter and wonderful
+        memories into your life.
+    </p>
+
+    <p>
+        Christmas is a season of beautiful surprises,
+        warm wishes and little moments that make
+        life special. So I wanted to create something
+        different for you instead of sending just
+        an ordinary Christmas message.
+    </p>
+
+    <p>
+        I hope every day of your life feels as magical
+        as Christmas morning. May your dreams come
+        closer, your smile become brighter and your
+        heart always stay full of happiness.
+    </p>
+
+    <p class="quote">
+        "May your Christmas sparkle with happiness!" ✨
+    </p>
+
+</section>
+
+
+<!-- PAGE 2 -->
+
+<section class="page">
+
+    <h2>🌻 Your Favourite Flowers</h2>
+
+    <p>
+        Sunflowers and white roses! 🌻🤍
+        Two beautiful flowers with two different
+        kinds of beauty.
+    </p>
+
+    <p>
+        Sunflowers remind us of sunshine, positivity
+        and happiness. White roses represent peace,
+        kindness and beautiful beginnings.
+    </p>
+
+    <p>
+        So here is an imaginary garden filled with
+        your favourite flowers, specially decorated
+        for your Christmas surprise!
+    </p>
+
+    <div class="grid">
+
+        <div class="tile">
+            <span>🌻</span>
+            Sunflowers
+        </div>
+
+        <div class="tile">
+            <span>🤍</span>
+            White Roses
+        </div>
+
+        <div class="tile">
+            <span>💐</span>
+            Flower Garden
+        </div>
+
+    </div>
+
+    <p class="quote">
+        "A little sunshine and a little elegance
+        for Khushi!" 🌻🤍
+    </p>
+
+</section>
+
+
+<!-- PAGE 3 -->
+
+<section class="page">
+
+    <h2>🍕 The Foodie Corner</h2>
+
+    <p>
+        Now let's talk about something very important!
+        FOOD! 😂❤️
+    </p>
+
+    <p>
+        Since you are a foodie and love all kinds
+        of food, this Christmas wish is dedicated
+        to every delicious dish in the world!
+    </p>
+
+    <p>
+        May your life always have delicious food,
+        amazing desserts, yummy snacks and plenty
+        of opportunities to enjoy your favourite meals.
+    </p>
+
+    <div class="grid">
+
+        <div class="tile">
+            <span>🍕</span>
+            Pizza
+        </div>
+
+        <div class="tile">
+            <span>🍔</span>
+            Burgers
+        </div>
+
+        <div class="tile">
+            <span>🍰</span>
+            Cakes
+        </div>
+
+        <div class="tile">
+            <span>🍫</span>
+            Chocolates
+        </div>
+
+        <div class="tile">
+            <span>🍟</span>
+            Snacks
+        </div>
+
+        <div class="tile">
+            <span>🍓</span>
+            Desserts
+        </div>
+
+    </div>
+
+    <p class="quote">
+        "Good food, good mood and Merry Christmas!" 😂❤️
+    </p>
+
+</section>
+
+
+<!-- PAGE 4 -->
+
+<section class="page">
+
+    <h2>🎧 Music Depends On Your Mood</h2>
+
+    <p>
+        You don't have just one favourite song.
+        Your music choice depends on your mood!
+        And honestly, every mood deserves its own
+        beautiful soundtrack. 🎶
+    </p>
+
+    <p>
+        So here is a special song added to your
+        Christmas surprise!
+    </p>
+
+    <div class="song">
+
+        <h2>7 rings 💎</h2>
+
+        <p>
+            Ariana Grande 🎶
+        </p>
+
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/QYh6mYIJG2Y?rel=0"
+            title="7 rings - Ariana Grande"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+
+        <p style="margin-top:15px">
+            Enjoy the music, Khushi! 💗
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 5 -->
+
+<section class="page">
+
+    <h2>✨ A Beautiful Wish For Your Future</h2>
+
+    <p>
+        Khushi, I hope the coming days bring
+        countless opportunities, beautiful experiences
+        and exciting new adventures into your life.
+    </p>
+
+    <p>
+        May you always have the confidence to follow
+        your dreams, the courage to face challenges
+        and the patience to enjoy every step of your
+        journey.
+    </p>
+
+    <p>
+        Never forget to enjoy the little things.
+        Sometimes the best memories come from
+        simple conversations, favourite songs,
+        delicious food and unexpected moments.
+    </p>
+
+    <p>
+        May you always be surrounded by people
+        who respect you, encourage you and appreciate
+        the wonderful person you are.
+    </p>
+
+    <p class="quote">
+        "Keep growing, keep smiling and keep shining!" ✨
+    </p>
+
+</section>
+
+
+<!-- FINAL PAGE -->
+
+<section class="page">
+
+    <h2>🎄 One Last Christmas Message</h2>
+
+    <p>
+        And finally, Khushi, I hope this little
+        Christmas website makes your day a little
+        more special.
+    </p>
+
+    <p>
+        May your Christmas be filled with beautiful
+        decorations, delicious food, cheerful music,
+        warm moments and unforgettable memories.
+    </p>
+
+    <p>
+        May you receive lovely surprises, achieve
+        your dreams and find happiness in the smallest
+        moments of everyday life.
+    </p>
+
+    <p>
+        Keep smiling, keep enjoying your favourite
+        songs and never stop being the foodie you are!
+        😂🍕
+    </p>
+
+    <p class="quote">
+        Merry Christmas, Khushi! 🎅🎄❤️
+    </p>
+
+    <div style="text-align:center;font-size:50px">
+        🎁 🌻 🤍 🎄 💗
+    </div>
+
+</section>
+
+
+<footer>
+
+    <h2 style="color:#ffe5a3">
+        Made Especially For Khushi ❤️
+    </h2>
+
+    <p>
+        A little Christmas magic, wrapped with
+        lots of wishes! 🎁
+    </p>
+
+    <p>
+        🌻🤍🍕🎶🎄
+    </p>
+
+</footer>
+
+
+<script>
+
+function openGift(){
+
+    const message=document.getElementById("giftMessage");
+
+    message.style.display="block";
+
+    document.querySelector(".gift-icon").innerHTML="🎉";
+
+    message.scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
